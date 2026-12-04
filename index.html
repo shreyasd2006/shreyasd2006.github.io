@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shreyas D · Machine learning research</title>
+<meta name="description" content="Shreyas D: CS undergraduate at Amrita Bengaluru and Research Intern at CSITM, IIM Bangalore. Machine learning research on where models go wrong: hallucination forecasting, honest evaluation, hyperparameter optimisation.">
+<meta name="theme-color" content="#ebebee">
+<meta property="og:title" content="Shreyas D · Machine learning research">
+<meta property="og:description" content="Research on where models go wrong, and engineering that ships the fix.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&f[]=switzer@400,500,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="lens-labels" id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="mark" href="#top">Shreyas D</a>
+  <nav aria-label="Sections">
+    <a href="#elements">Research</a>
+    <a href="#numbers">Results</a>
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
+</header>
+
+<div class="rail" aria-hidden="true"><div class="rail-scale"><span>0.45</span><span>0.5</span><span>0.6</span><span>0.7</span><span>0.8</span><span>1</span><span>1.2</span><span>1.5</span><span>2</span><span>3</span><span>5</span><span>10</span><span>∞</span></div><i class="rail-index"></i><b class="rail-unit">m</b></div>
+<main id="top">
+  <!-- 1 · hero -->
+  <section class="hero" data-scene="hero" aria-labelledby="name">
+    <div class="hero-copy">
+      <h1 id="name"><span class="ln"><span>Shreyas D.</span></span></h1>
+      <p class="hero-line"><span class="ln"><span>Machine learning research on where</span></span> <span class="ln"><span>models go wrong, and engineering</span></span> <span class="ln"><span>that ships the fix.</span></span></p>
+    </div>
+    <dl class="spec">
+      <div><dt>Papers</dt><dd>5 · Best Paper Award, ICICC 2026</dd></div>
+      <div><dt>Now</dt><dd>Research Intern, CSITM, IIM Bangalore</dd></div>
+      <div><dt>Study</dt><dd>B.Tech CSE, Amrita Bengaluru · CGPA 9.00</dd></div>
+    </dl>
+    <p class="cue">Scroll</p>
+  </section>
+
+  <!-- 2 · focus: iris + rack focus -->
+  <section class="pin focus" data-scene="focus" aria-labelledby="focus-h">
+    <div class="sticky">
+      <h2 id="focus-h" class="rack">Confidently wrong is the hardest error to see.</h2>
+      <p class="fill" data-fill>A language model cites a sentence its sources never said. A classifier “detects” schizophrenia by reading the recording device. A WhatsApp message passes for your bank. My research looks for that moment, early, and reports results honestly enough that nobody mistakes them for more than they are.</p>
+    </div>
+  </section>
+
+  <!-- 3 · exploded view -->
+  <section class="elements" id="elements" aria-labelledby="el-h">
+    <div class="pin runway" data-scene="elements">
+      <div class="sticky">
+        <h2 id="el-h">Six elements.<br>One focus.</h2>
+        <p class="el-sub">Five papers and the research line they lead to.</p>
+      </div>
+    </div>
+    <ol class="el-list" data-scene="list" aria-label="Papers and research">
+      <li><b>Momentum-SHA</b><span>Best Paper Award · ICICC 2026</span><p>Successive halving that remembers how past trials moved (kernel density estimates over history), so it cuts weak hyperparameter configurations sooner. Tiny-ImageNet, UCF-101, SQuAD.</p></li>
+      <li><b>Hallucination early warning</b><span>Research in progress · RAGTruth</span><p>Reads a generator's own attention to warn before a hallucinated sentence is written, extending Lookback Lens from detection to forecasting.</p></li>
+      <li><b>Urban air-quality forecasting</b><span>Scientific Reports</span><p>Long-range AQI forecasts for three Indian cities with TensorFlow models, including transformers; SHAP shows which pollutants drive each season.</p></li>
+      <li><b>Predictive memory bounding for LLM inference</b><span>Engineered Science · revision requested</span><p>A GI/G/K queueing model with LightGBM predicts KV-cache growth in long chats, so a server can act before GPU memory runs out.</p></li>
+      <li><b>Architected Illusion</b><span>Philosophy &amp; Technology · submitted · corresponding author</span><p>Classical Indian theories of error (Khyāti-vāda) applied to AI hallucination, deepfakes and misinformation.</p></li>
+      <li><b>The Pulverizer's reach</b><span>Archive for History of Exact Sciences · revision requested</span><p>Aryabhaṭa's Kuṭṭaka, the Extended Euclidean Algorithm, and its place in RSA and elliptic-curve cryptography. <a href="#kuttaka">Try it below.</a></p></li>
+    </ol>
+  </section>
+
+  <!-- 4 · numbers -->
+  <section class="flow numbers" id="numbers" data-scene="numbers" aria-labelledby="num-h">
+    <div class="wrap">
+      <h2 id="num-h">Results, with their error bars.</h2>
+      <p class="lead">Work in progress, shown the way I'd want to read it: every score next to the thing that could make it wrong.</p>
+
+      <article class="reading">
+        <div class="reading-head"><h3>Hallucination early warning</h3><p>RAGTruth · first full run</p></div>
+        <div class="gauge" data-gauge role="img" aria-label="F1 before the answer starts: baseline 0.746, mine 0.795. Run-to-run noise is about 0.02.">
+          <span class="g-label">F1, warning before the answer starts</span>
+          <div class="g-track"><i class="g-band" style="--a:.536;--b:.821"></i><b class="g-tick base" style="--v:.329"><em>baseline</em><span data-count="0.746">0.746</span></b><b class="g-tick mine" style="--v:.679"><em>mine</em><span data-count="0.795">0.795</span></b></div>
+          <div class="g-axis"><span>0.70</span><span>0.84</span></div>
+        </div>
+        <div class="gauge" data-gauge role="img" aria-label="F1 before the next sentence: baseline 0.438, mine 0.473.">
+          <span class="g-label">F1, warning before the next sentence</span>
+          <div class="g-track"><i class="g-band" style="--a:.379;--b:.664"></i><b class="g-tick base" style="--v:.271"><em>baseline</em><span data-count="0.438">0.438</span></b><b class="g-tick mine" style="--v:.521"><em>mine</em><span data-count="0.473">0.473</span></b></div>
+          <div class="g-axis"><span>0.40</span><span>0.54</span></div>
+        </div>
+        <p class="caveat"><b>Caveat</b> Re-runs move F1 by about ±0.02, so the next-sentence gain is real but small. Paper in progress.</p>
+      </article>
+
+      <article class="reading">
+        <div class="reading-head"><h3>Schizophrenia from resting EEG</h3><p>Dynamic Bayesian network · 28 people</p></div>
+        <p class="reading-text">The signal wasn't in average brain rhythms but in how much they fluctuate. A 35-node dynamic Bayesian network over regional rhythm power, fused with an instability network, tested on people it never saw (leave-one-subject-out).</p>
+        <div class="gauge" data-gauge role="img" aria-label="Accuracy from 50 to 100 percent: chance 50, recording-device header alone 78.6, recorder-adjusted model 82, full model 89.">
+          <span class="g-label">Accuracy on unseen people</span>
+          <div class="g-track"><b class="g-tick chance" style="--v:0"><em>chance</em><span>50%</span></b><b class="g-tick warn" style="--v:.572"><em>header alone</em><span data-count="78.6" data-suffix="%">78.6%</span></b><b class="g-tick base low" style="--v:.64"><em>recorder-adjusted</em><span data-count="82" data-suffix="%">82%</span></b><b class="g-tick mine" style="--v:.78"><em>model · 25/28</em><span data-count="89" data-suffix="%">89%</span></b></div>
+          <div class="g-axis"><span>50%</span><span>100%</span></div>
+        </div>
+        <p class="caveat"><b>Caveat</b> I found that the EEG file header alone separates the groups at 78.6%, because 8 of 14 patients were recorded on a different device setup. Adjusted for the recorder, the model holds at 82%. The idea was found on these same 28 people, so it needs a second dataset before anyone should believe it. AUC 0.908, permutation p = 0.002.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 5 · work -->
+  <section class="flow work" id="work" data-scene="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <h2 id="work-h">Engineering that ships.</h2>
+      <p class="lead">Research is half of it. The other half runs on phones and servers.</p>
+      <ul class="rows">
+        <li><h3>Saavdhan</h3><p>Scam checker for SMS, WhatsApp and Telegram messages in Indian languages: a Python server running a MuRIL model, and an Android app with a smaller on-phone model for when there's no network. Built with the team at CSITM, IIM Bangalore.</p><span class="tags">Python · MuRIL · Android</span></li>
+        <li><h3>VisionNav</h3><p>Walking navigation for blind and low-vision people that works on offline maps, built in Kotlin and Jetpack Compose. A research prototype, now carried on by teammates.</p><span class="tags">Kotlin · Compose · offline maps</span></li>
+        <li><h3>IIM Bangalore web prototypes</h3><p>Four concept redesigns of the IIMB website, built from the institute's real content and refined through rounds of feedback.</p><span class="tags">HTML · CSS · GSAP</span></li>
+        <li><h3>Ignite CTF backend</h3><p>Flask and PostgreSQL backend for a live competitive-programming platform on Azure, with GitHub Actions deployments and test runners for Python, C and Java submissions.</p><span class="tags">Flask · PostgreSQL · Azure · CI/CD</span></li>
+        <li><h3><a href="https://github.com/shreyasd2006/BookFlow-AI">BookFlow-AI</a></h3><p>Booking assistant with RAG over uploaded PDFs, intent detection, multi-turn booking with confirmation, email receipts and an admin dashboard.</p><span class="tags">LangChain · Streamlit · Groq</span></li>
+        <li><h3>Smart Airport network</h3><p>A Bengaluru airport network in Packet Tracer: segmented VLANs, ACLs, IoT automation, and RFID staff doors that open when the fire alarm goes off.</p><span class="tags">Cisco Packet Tracer</span></li>
+        <li><h3><a href="https://github.com/shreyasd2006/kannada-connections">Kannada Connections</a></h3><p>A daily word puzzle in Kannada: find the four groups of four.</p><span class="tags">JavaScript</span></li>
+        <li><h3>MindLock</h3><p>A Flutter app that tracks focus time and makes unconscious phone use visible.</p><span class="tags">Flutter</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="band" aria-hidden="true">
+    <p class="band-row" data-band="-1"><span>Best Paper · ICICC 2026</span><span>Scientific Reports</span><span>Engineered Science</span><span>Philosophy &amp; Technology</span><span>Archive for History of Exact Sciences</span><span>Best Paper · ICICC 2026</span><span>Scientific Reports</span><span>Engineered Science</span></p>
+    <p class="band-row quiet" data-band="1"><span>Python</span><span>TensorFlow</span><span>LightGBM</span><span>SHAP</span><span>MuRIL</span><span>Kotlin</span><span>Jetpack Compose</span><span>Flask</span><span>PostgreSQL</span><span>Azure</span><span>LangChain</span><span>Flutter</span><span>Python</span><span>TensorFlow</span><span>LightGBM</span></p>
+  </div>
+
+  <!-- 6 · kuttaka -->
+  <section class="flow kuttaka" id="kuttaka" data-scene="kuttaka" aria-labelledby="kut-h">
+    <div class="wrap">
+      <h2 id="kut-h">The Pulverizer.</h2>
+      <p class="lead">Kuṭṭaka means “pulverising”: Aryabhaṭa ground a hard equation into smaller ones until the answer fell out. RSA keys are computed the same way today. Try it.</p>
+      <form class="kut" id="kut" novalidate>
+        <p class="eq">Smallest whole <i>x</i> so that
+          <input id="ka" inputmode="numeric" value="221" aria-label="a"> × <i>x</i> +
+          <input id="kc" inputmode="numeric" value="65" aria-label="c"> divides evenly by
+          <input id="kb" inputmode="numeric" value="195" aria-label="b">
+        </p>
+        <button type="submit">Pulverise</button>
+        <p class="kut-note">The default is a classic example from Bhāskara's Līlāvatī.</p>
+      </form>
+      <div class="grind" id="grind" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- 7 · about -->
+  <section class="flow about" id="about" data-scene="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <h2 id="about-h">Specifications.</h2>
+      <dl class="specs">
+        <div><dt>Study</dt><dd>B.Tech Computer Science and Engineering, Amrita Vishwa Vidyapeetham, Bengaluru, 2024–2028. CGPA 9.00 / 10, Scholarship for Academic Excellence.</dd></div>
+        <div><dt>Research</dt><dd>Research Intern, Centre for Software and IT Management, IIM Bangalore, since September 2026. Fraud detection, a GriefBot dataset on AI-mediated bereavement, and the projects above.</dd></div>
+        <div><dt>Editorial</dt><dd>Editorial Assistant, MIT School of Vedic Sciences, MIT-ADT University.</dd></div>
+        <div><dt>Awards</dt><dd>Best Paper Award, ICICC 2026 · 1st place, Bharat and Its Scientific Glory, 2025 · 2nd place, Infinity Gauntlet Hackathon, 2026.</dd></div>
+        <div><dt>Talks</dt><dd>Lakṣaṇa-Parīkṣā: a definition-audit algorithm from Indian logic · Beyond Vibe Coding: production-ready software with AI.</dd></div>
+        <div><dt>Certificates</dt><dd>IBM Machine Learning Professional · Google Cybersecurity Professional.</dd></div>
+        <div><dt>Tools</dt><dd>Python, C, JavaScript, SQL · PyTorch, TensorFlow, scikit-learn, LightGBM, LangChain · Flask, Node, PostgreSQL, MongoDB · Docker, Azure, AWS, GitHub Actions · Kotlin, Flutter.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 8 · contact: dive through the lens -->
+  <section class="pin contact" id="contact" data-scene="contact" aria-labelledby="contact-h">
+    <div class="sticky">
+      <div class="card">
+        <h2 id="contact-h">Let's look closer.</h2>
+        <p>Working on how machines go wrong, or need someone who ships the fix? I'd like to hear from you.</p>
+        <p class="links">
+          <a class="btn primary" href="https://www.linkedin.com/in/shreyas-d-39195a202">LinkedIn</a>
+          <a class="btn" href="https://github.com/shreyasd2006">GitHub</a>
+        </p>
+        <p class="foot">Shreyas D · Bengaluru · 2026. The lens is modelled and rendered live in your browser.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script type="module" src="js/scene.js"></script>
+<script src="js/ui.js" defer></script>
+</body>
+</html>
