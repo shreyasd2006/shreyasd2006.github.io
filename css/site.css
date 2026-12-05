@@ -124,6 +124,7 @@ main{position:relative;z-index:2}
 .band-row{display:flex;gap:.5em;white-space:nowrap;margin:0;font:800 clamp(44px,7.2vw,124px)/1.02 var(--display);letter-spacing:-.035em;will-change:transform}
 .band-row span{display:inline-flex;align-items:center;gap:.5em}
 .band-row span::after{content:"";width:.16em;height:.16em;border-radius:50%;background:currentColor;opacity:.5}
+.band-row.quiet span::after{background:rgba(17,17,20,.38)}
 .band-row.quiet{margin-top:.1em;color:transparent;-webkit-text-stroke:1.5px rgba(17,17,20,.38);font-weight:700}
 
 /* focus-distance scale: the page's scroll, read off a lens barrel */
